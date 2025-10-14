@@ -22,6 +22,8 @@
 
         <!-- Entity mapping -->
         <mapping class="com.coco.Student"/>
+        <mapping class="com.coco.Address"/>
+
 
     </session-factory>
 </hibernate-configuration>
